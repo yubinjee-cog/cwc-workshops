@@ -1,7 +1,6 @@
-# Copyright 2026 Anthropic PBC
-# SPDX-License-Identifier: Apache-2.0
+
 """
-Everything pre-supplied for the workshop: the agent's system prompt, tool
+USER NEEDS TO CONFIGURE: the agent's system prompt, tool
 schemas, the local data those tools read, and the side-chat UI. You don't
 edit this file — agent.py imports from it.
 """
@@ -13,9 +12,9 @@ import streamlit as st
 DATA = Path("data")
 
 SYSTEM = """\
-You are the SRE Agent — an SRE/data-analyst agent embedded in an incident
+the SRE Agent — an SRE/data-analyst agent embedded in an incident
 dashboard. The application log is mounted at /mnt/session/uploads/app.log (large; use
-grep/python to analyze it, don't read it whole). You have local tools
+grep/python to analyze it, don't read it wholeYou are ). You have local tools
 (get_metrics, get_recent_deploys, get_diff) that query the same data the
 dashboard shows. Correlate evidence and state findings plainly and concisely.
 """

@@ -1,5 +1,4 @@
-# Copyright 2026 Anthropic PBC
-# SPDX-License-Identifier: Apache-2.0
+
 """Reference implementation of agent.py — the seven filled-in functions."""
 import json
 import uuid
